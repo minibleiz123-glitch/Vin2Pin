@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIN2PIN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <nav class="navigation">
+    <a href="#about">Обо мне</a>
+    <a href="#clock">Время</a>
+    <a href="#contacts">Контакты</a>
+    </nav>
+
+        <h1>VIN2PIN</h1>
+        <div class="status">
+            <span class="online-dot"></span>
+            SYSTEM ONLINE
+        </div>
+        <p>Моя электронная визитка</p>
+        <section id="about" class="info-section">
+        <h2>Обо мне</h2>
+        <p>Добро пожаловать в мой цифровой мир!</p>
+        <p>Интересуюсь технологиями, программированием и созданием собственных проектов.</p>
+        </section>
+
+        <section id="clock" class="info-section">
+        <h2>Местное время</h2>
+        <div id="time">00:00:00</div>
+        <div id="date">Загрузка даты...</div>
+        </section>
+
+        <a class="telegram" id="contacts"
+           href="https://t.me/Vin_2_Pin"
+           target="_blank">
+            Мой Telegram
+        </a>
+
+        <button class="Discord" onclick="copyDiscord()">
+            Мой Discord
+        </button>
+        <button onclick="copyTelegram()">
+            Скопировать Telegram
+        </button>
+        <p id="message"></p>
+        <footer class="footer">
+        <p>© 2026 VIN2PIN</p>
+        <span>ALL RIGHTS RESERVED</span>
+        </footer>
+        <script src="script.js"></script>
+
+    </div>
+
+</body>
+</html>

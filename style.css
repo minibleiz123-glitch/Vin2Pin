@@ -1,0 +1,374 @@
+body {
+    background: radial-gradient(
+        circle at center,
+        #250808 0%,
+        #100505 45%,
+        #050505 100%
+    );
+
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    background: #1b1d24;
+    width: 350px;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 40px #00000080;
+}
+
+h1 {
+    font-size: 45px;
+    color: white;
+    letter-spacing: 3px;
+}
+
+p {
+    color: #a0a0a0;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.telegram {
+    display: block;
+    background: #229ED9;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.discord {
+    background: #5865F2;
+    color: white;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.telegram:hover,
+.discord:hover {
+    transform: scale(1.04);
+    opacity: 0.85;
+}
+button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size:16px;
+    font-family: Arial, sans-serif;
+}
+#message {
+    color: #4caf50;
+    font-size: 14px;
+    margin-top: 15px;
+}
+button {
+    background: #e50914;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+button:hover {
+    background: #b20710;
+    transform: scale(1.02);
+}
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+input:focus {
+    border-color: #e50914;
+    box-shadow: 0 0 8px #e50914;
+}
+.card {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #292929;
+    box-shadow: 0 0 30px rgba(229, 9, 20, 0.12);
+    transition: 0.3s;
+}
+.card:hover {
+    box-shadow: 0 0 30px rgba(229, 9, 20, 0.3);
+    transform: translateY(-3px);
+}
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(0);
+    }
+}
+.card {
+    animation: appear 0.7s ease;
+}
+button:active {
+    transform: scale(0.97);
+    box-shadow: 0 0 15px #e50914;
+}
+#message {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+#message.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 400px;
+        padding: 25px 20px;
+        box-sizing: border-box;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 14px;
+    }
+
+    a {
+        display: block;
+        text-align: center;
+        margin-bottom: 12px;
+    }
+}
+h1 {
+    color: #ffffff;
+    font-size: 38px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 10px #e50914,
+                 0 0 20px #e50914;
+    animation: logoGlow 2s infinite alternate;
+}
+
+@keyframes logoGlow {
+    from {
+        text-shadow: 0 0 5px #e50914;
+    }
+
+    to {
+        text-shadow: 0 0 25px #e50914,
+                     0 0 40px #e50914;
+    }
+}
+body {
+    background: radial-gradient(circle at center, #1a0808, #050505 75%);
+    min-height: 100vh;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: #e50914;
+    filter: blur(100px);
+    opacity: 0.15;
+    top: -80px;
+    right: -80px;
+    pointer-events: none;
+}
+.card {
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+.card button {
+    margin-top: 10px;
+}
+
+.card a {
+    margin-bottom: 10px;
+}
+body {
+    background-size: 200% 200%;
+    animation: backgroundMove 8s ease-in-out infinite alternate;
+}
+
+@keyframes backgroundMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+.card button,
+.card a {
+    transition: all 0.3s ease;
+}
+
+.card button:hover,
+.card a:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 20px rgba(229, 9, 20, 0.7);
+}
+
+.card button:active,
+.card a:active {
+    transform: scale(0.97);
+}
+.status {
+    color: #4caf50;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin: 15px 0;
+}
+
+.online-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #4caf50;
+    border-radius: 50%;
+    margin-right: 8px;
+    box-shadow: 0 0 10px #4caf50;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        opacity: 0.3;
+    }
+}
+.footer {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    text-align: center;
+}
+
+.footer p {
+    color: #ffffff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.footer span {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: #e50914;
+    text-shadow: 0 0 10px #e50914;
+}
+.info-section {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 15px;
+    background: rgba(255,255,255,0.04);
+}
+
+.info-section h2 {
+    color: #ff4545;
+    text-shadow: 0 0 10px #ff2222;
+    font-size: 20px;
+}
+
+.info-section p {
+    color: #ddd;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#time {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: bold;
+    text-shadow: 0 0 15px red;
+    margin: 15px 0;
+}
+
+#date {
+    color: #aaa;
+    font-size: 14px;
+}
+.info-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.info-section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 15px #ff3030,
+                0 0 30px rgba(255, 30, 30, 0.5);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+.telegram {
+    transition: all 0.3s ease;
+}
+
+.telegram:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 20px #00d9ff,
+                0 0 35px rgba(0, 217, 255, 0.5);
+}
